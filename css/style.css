@@ -1,0 +1,188 @@
+body {
+    background-color: #f4f4f4;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #1e1e2f;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav h1 {
+    color: white;
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero {
+    background-color: darkgray;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.vakken-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.vak-kaart {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 45%;
+    box-sizing: border-box;
+}
+
+.vak-kaart h3 {
+    color: purple;
+    margin-top: 0;
+}
+
+.rooster-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.rooster-tekst {
+    width: 50%;
+}
+
+.rooster-afbeelding {
+    width: 45%;
+}
+
+.rooster-afbeelding img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+#sfeer {
+    overflow: auto;
+    padding: 60px 20px;
+}
+
+#sfeer h2 {
+    margin: 0 0 15px 0;
+}
+
+#sfeer p {
+    width: 50%;     
+    float: left;    
+    margin: 0;
+}
+
+#opleiding {
+    overflow: auto;
+    padding: 60px 20px;
+}
+
+#opleiding h2 {
+    margin: 0 0 15px 0;
+}
+
+#opleiding p {
+    width: 50%;     
+    float: left;    
+    margin: 0;
+}
+
+#versnellen {
+    overflow: auto;
+    padding: 60px 20px;
+}
+
+#versnellen h2 {
+    margin: 0 0 15px 0;
+}
+
+#versnellen p {
+    width: 50%;     
+    float: left;    
+    margin: 0;
+}
+
+.afbeelding.school {
+    width: 45%;     
+    float: right;   
+}
+
+.afbeelding.school img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        padding-top: 10px;
+    }
+
+    nav ul li {
+        margin: 5px 10px;
+    }
+
+    .rooster-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rooster-tekst, 
+    .rooster-afbeelding,
+    #sfeer p, 
+    #opleiding p, 
+    #versnellen p,
+    .afbeelding.school {
+        width: 100% !important;
+        float: none !important;
+    }
+
+    .afbeelding.school {
+        margin-top: 20px;
+    }
+
+    .vak-kaart {
+        width: 100%;
+    }
+}
+
